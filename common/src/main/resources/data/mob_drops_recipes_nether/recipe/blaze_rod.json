@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:gold_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " II",
+    "ISI",
+    "II "
+  ],
+  "result": {
+    "id": "minecraft:blaze_rod"
+  },
+  "show_notification": true
+}

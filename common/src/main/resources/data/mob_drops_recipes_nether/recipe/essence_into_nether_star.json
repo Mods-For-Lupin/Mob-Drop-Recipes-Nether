@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "e2i",
+  "key": {
+    "E": "mob_drops_recipes_nether:nether_essence_epic",
+    "R": "mob_drops_recipes_nether:nether_essence_rare",
+    "U": "mob_drops_recipes_nether:nether_essence_uncommon"
+  },
+  "pattern": [
+    "UEU",
+    "ERE",
+    "UEU"
+  ],
+  "result": {
+    "id": "minecraft:nether_star"
+  },
+  "show_notification": true
+}
